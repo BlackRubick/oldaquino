@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Escuela Superior de Trabajo Social</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet"/>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="shortcut icon" href="assets/img/favicons.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <style>
+    .fade-in {
+      animation: fadeIn 1.2s ease-in-out forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-300vw);
+  }
+}
+
+.carousel-track {
+  animation: scroll 30s linear infinite;
+}
+
+  </style>
+</head>
+<body class="bg-gray-100 font-sans leading-normal tracking-normal">
+
+  <!-- Header -->
+  <header class="bg-teal-400 shadow-md fixed w-full z-10 top-0">
+    <div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-16">
+      <img src="img/favicons.png" width="3%">
+      <button id="menu-toggle" class="md:hidden text-2xl focus:outline-none text-white ">☰</button>
+      <nav id="menu" class="hidden md:flex space-x-4 text-lg">
+        <a href="index.html" class="text-white hover:text-green-400">Inicio</a>
+        <a href="quienes-somos.html" class="text-white hover:text-green-400">Quiénes somos</a>
+        <a href="" class="text-white hover:text-green-400"></a>
+        <a href="" class="text-white hover:text-green-400"></a>
+        <a href="" class="text-white hover:text-green-400"></a>
+      </nav>
+    </div>
+    <div id="mobile-menu" class="md:hidden hidden px-4 pb-4 bg-teal-400">
+      <a href="#" class="block py-2 text-white hover:text-green-400">Inicio</a>
+      <a href="#galeria" class="block py-2 text-white hover:text-green-400">Talleres</a>
+      <a href="#" class="block py-2 text-white hover:text-green-400"></a>
+      <a href="#" class="block py-2 text-white hover:text-green-400"></a>
+      <a href="#" class="block py-2 text-white hover:text-green-400"></a>
+    </div>
+  </header>
+
+  <main class="pt-20 max-w-7xl mx-auto px-4 fade-in text-center py-16">
+
+    
+  
+<!-- Destacados -->
+    <section id="galeria" class="mb-16 py-8">
+    <figure class="rounded-lg overflow-hidden shadow bg-white">
+      <h2 class="text-3xl font-bold text-gray-800 text-center mb-8">Destacados</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+
+        <figure class="rounded-lg overflow-hidden shadow bg-white">
+        <img src="img/img-enc-ts.jpg" class="w-full hover:scale-105 transition-transform duration-300" />
+        <figcaption class="p-2 text-justify text-sm text-gray-700">
+            <b> Congreso Internacional de Trabajo Social</b>
+            <br>
+            <br>
+            El pasado 23 de octubre de 2025 se llevó a cabo el VII Congreso Internacional de Trabajo Social, bajo el lema 
+            “Tejiendo Caminos de Trabajo Social, Ante los Nuevos Contextos Emergentes”.
+            <br>
+            <br>
+            <br>
+            <br>
+            <a href="https://www.facebook.com/photo/?fbid=1428929825905711&set=pcb.1428930779238949" target="_blank"><button class="bg-teal-400 text-white font-bold py-2 px-4 rounded transition duration-300 ease-in-out hover:bg-teal-300">
+            Ver más ...
+            </button></a>
+        </figure>
+
+
+        <figure class="rounded-lg overflow-hidden shadow bg-white">
+        <img src="img/img-direct-ests.jpg" class="w-full hover:scale-105 transition-transform duration-300" />
+        <figcaption class="p-2 text-justify text-sm text-gray-700">
+            <b>Presentación de directora</b>
+            <br>
+            <br>
+           El día de hoy 21 de octubre del presente año se presentó ante la comunidad educativa la Lic. 
+           Gabriela Esperanza Méndez Bermúdez como nueva directora de la Escuela Superior de Trabajo Social "Jesús Aquino Juan"
+            <br>
+            <br>
+            <a href="https://www.facebook.com/photo/?fbid=1421973123268048&set=pcb.1421998936598800" target="_blank"><button class="bg-teal-400 text-white font-bold py-2 px-4 rounded transition duration-300 ease-in-out hover:bg-teal-300">
+            Ver más ...
+            </button></a>
+        </figure>
+
+        <figure class="rounded-lg overflow-hidden shadow bg-white">
+        <img src="img/img-47aniversario.jpg" class="w-full hover:scale-105 transition-transform duration-300" />
+        <figcaption class="p-2 text-justify text-sm text-gray-700">
+            <b>47 años de la Profesionalización del trabajo Social en Chiapas</b>
+            <br>
+            <br>
+            "Nuestro aniversario momentos para celebrar las alegrías de hoy, 
+            las memorias del ayer y las esperanzas del mañana". 
+            <br>
+            <br>
+            <br>
+            <a href="https://www.facebook.com/share/p/17W9FzhPAV/"><button class="bg-teal-400 text-white font-bold py-2 px-4 rounded transition duration-300 ease-in-out hover:bg-teal-300">
+            Ver más ...
+            </button></a>
+        </figure>
+
+        </figure>
+    </section>
+
+
+<!-- Noticias -->
+    <section id="noticias" class="mb-16 py-8">
+    <figure class="rounded-lg overflow-hidden shadow bg-white">
+      <h2 class="text-3xl font-bold text-gray-800 text-center mb-8">Noticias</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+
+        <figure class="rounded-lg overflow-hidden shadow bg-white">
+        <img src="img/img-dia-muertos.jpg" class="w-full hover:scale-105 transition-transform duration-300" />
+        <figcaption class="p-2 text-justify text-sm text-gray-700">
+            <b>Día de muertos</b>
+            <br>
+            <br>
+            Hoy miércoles 29 de octubre de 2025, dentro del marco del "DIA DE MUERTOS O DE LOS FIELES DIFUNTOS", 
+            nuestra comunidad educativa se une a la celebración que 
+            remarca nuestra identidad como parte de nuestra cultura mexicana.
+            <br>
+            <br>
+            <br>
+            <br>
+            <a href="https://www.facebook.com/photo/?fbid=1430044379127589&set=pcb.1430051379126889" target="_blank"><button class="bg-teal-400 text-white font-bold py-2 px-4 rounded transition duration-300 ease-in-out hover:bg-teal-300">
+            Ver más ...
+            </button></a>
+        </figure>
+
+        <figure class="rounded-lg overflow-hidden shadow bg-white">
+        <img src="img/img-visit-ts.jpg" class="w-full hover:scale-105 transition-transform duration-300" />
+        <figcaption class="p-2 text-justify text-sm text-gray-700">
+            <b>Visita guiada a la Fiscalía de la Mujer</b>
+            <br>
+            <br>
+            Dias 23 y 24 de octubre, alumnos de los primeros semestres de la Escuela Superior de Trabajo Social "Jesús Aquino Juan"
+            visitaron la Fiscalia de la Mujer con la finalidad que conozcan las funciones que desempeñan las trabajadoras y trabajadores
+            sociales en diferentes áreas de intervención.
+            <br>
+            <br>
+            <a href="https://www.facebook.com/photo?fbid=1325860449545983&set=pcb.1325860946212600"><button class="bg-teal-400 text-white font-bold py-2 px-4 rounded transition duration-300 ease-in-out hover:bg-teal-300">
+            Ver más ...
+            </button></a>
+        </figure>
+
+
+        <figure class="rounded-lg overflow-hidden shadow bg-white">
+        <img src="img/img-graduacion-25.jpg" class="w-full hover:scale-105 transition-transform duration-300" />
+        <figcaption class="p-2 text-justify text-sm text-gray-700">
+            <b>Generación 2021 - 2025 “semillas que fructifican”</b>
+            <br>
+            <br>
+            15 de agosto de 2025, la Escuela Superior de Trabajo Social “Jesús Aquino Juan“, llevó a cabo la ceremonia de graduación de la sexagésimo tercera, generación 2021 - 2025 “semillas que fructifican” de Licenciadas y Licenciados En Trabajo Social.
+            <br>
+            <br>
+            <br>
+            <a href="https://www.facebook.com/photo?fbid=1357683219697039&set=pcb.1357760409689320"><button class="bg-teal-400 text-white font-bold py-2 px-4 rounded transition duration-300 ease-in-out hover:bg-teal-300">
+            Ver más ...
+            </button></a>
+        </figure>
+
+        </figure>
+    </section>
+
+    <!-- Info -->
+    <section id="info" class="mb-16">
+    <figure class="rounded-lg overflow-hidden shadow bg-white ">
+      <h2 class="text-3xl font-bold text-gray-800 text-center mb-8">Licenciatura en Trabajo Social</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-4">
+
+        <figure class="rounded-lg overflow-hidden shadow bg-white">
+        <img src="img/img-trabajo-social.jpg" class="w-full hover:scale-105 transition-transform duration-300" />
+        <figcaption class="p-2 text-justify text-sm text-gray-700">
+        </figure>
+
+        <figure class="rounded-lg overflow-hidden shadow bg-white">
+        <figcaption class="p-2 text-justify text-sm text-gray-700">
+          <p align="justify">El Trabajo Social es una profesión basada en la práctica y una disciplina académica que 
+            promueve el cambio y el desarrollo social, la cohesión social y el fortalecimiento y la liberación de 
+            las personas.</p>
+            <br><br>
+          <p align="justify">
+            <h2 class="text-lg font-bold text-gray-800 text-left mb-8">Mercado Laboral</h2>
+<b>Por área de intervención</b><br>
+
+Salud, Empresarial, Jurídica, Psiquiatrica, Desarrollo comunitario, Educativa, Vivienda, Penitenciaria, Asistencial.
+<br><br>
+
+<b>Por su campo</b>
+
+Instituciones públicas, Organizaciones sociales, Organizaciones privadas, Prácticas individuales.
+<br><br>
+
+
+<b>Por su nivel de atención</b>
+
+Individuo, grupal y comunitario.
+          </p>
+        </figure>
+
+        </div>
+        </figure>
+    </section>
+
+    <!--Ubicación-->
+    <section id="ubicacion" class="mb-16">
+      <figure class="rounded-lg overflow-hidden shadow bg-white">
+      <h2 class="text-3xl font-bold text-gray-800 text-center mb-8">Visítanos</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-4">
+        <figure class="rounded-lg overflow-hidden shadow bg-white">
+          <figcaption class="p-2 text-justify text-sm text-gray-700">
+            <h2 class="text-lg font-bold text-gray-800 text-center mb-8">Video tour</h2>
+        <video class="h-full w-full rounded-lg" controls >    
+          <source src="videos/videoe.mp4" type="video/mp4" controls/>
+          Your browser does not support the video tag.
+          </video>
+        </figcaption>
+    </figure>
+
+  <figure class="rounded-lg overflow-hidden shadow bg-white">
+          <figcaption class="p-2 text-justify text-sm text-gray-700">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3820.8124750440634!2d-93.06042479999999!3d16.
+      736206000000013!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ecdbd8f7f174bb%3A0xc96b2c667646eaf7!2sEscuela%20Superior
+      %20de%20Trabajo%20Social%20Jes%C3%BAs%20Aquino%20Juan!5e0!3m2!1ses!2smx!4v1743109570292!5m2!1ses!2smx" 
+      width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </figcaption>
+    </figure>
+      </div>
+      </figure>
+      </section>
+
+      <section id="galeria" class="mb-16">
+      <figure class="rounded-lg overflow-hidden shadow bg-white">
+      <h2 class="text-3xl font-bold text-gray-800 text-center mb-8">Páginas de interés</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+    
+
+ <figure class="rounded-lg overflow-hidden shadow bg-white">
+          <a href="https://bibliotecavirtualdemexico.cultura.gob.mx/" target="_blank"><img src="img/BVMLogo.png" width="100%"></a>
+          <figcaption class="p-2 text-justify text-sm text-gray-700">
+            <p align="justify">
+    Consulta la biblioteca virtual de México. Es gratuito
+    </p>
+        </figcaption>
+        </figure>
+
+        </div>
+        </figure>
+
+      </section>
+</main>
+
+<!--Footer-->
+  <footer class="bg-teal-400 text-center py-6 text-white">
+    <section id="galeria" class="mb-16">
+    <div class="flex flex-col md:flex-row gap-6">
+  <div class="flex-1 p-4 rounded shadow flex flex-col items-center text-center">
+      <img src="img/favicons.png" width="15%">
+      <br>
+      <div class="redes-sociales space-x-4">
+Concientizar<br>
+Servir<br>
+Transformar
+</div>
+  </div>
+  
+  <div class="flex-1  p-4 rounded shadow items-center">
+    <h2 class="text-2xl font-bold text-white  mb-8">Conócenos</h2>
+  <div class="redes-sociales space-x-4">
+<a href="https://www.facebook.com/TS.Chiapas" target="_blank">
+  <i class="fa-brands fa-facebook text-white text-3xl hover:text-blue-200"></i>
+</a>
+<a href="https://www.youtube.com/@escuelasuperiordetrabajoso4213" target="_blank">
+  <i class="fa-brands fa-youtube text-white text-3xl hover:text-blue-200"></i>
+</a>
+<a href="" target="_self">
+  <i class="fa-solid fa-envelope text-white text-3xl hover:text-blue-200"></i>
+</a>
+</div>
+<br>
+<hr>
+  </div>
+ 
+  <div class="flex-1  p-4 rounded shadow items-center">
+     <h2 class="text-2xl font-bold text-white  mb-8">Ubícanos</h2>
+    <p class="text-white text-base">
+        Km. 6.5 Carretera Tuxtla Gutiérrez-Chiapa de Corzo,<br>
+        Satélite Loma Larga <br>
+         Tuxtla Gutiérrez, Chiapas<br>
+        Teléfono: 961 614 1915
+   </p> 
+  </div>
+</div>
+</section>
+<p class="text-white text-base">
+    © 2025 - Escuela Superior de Trabajo Social - Jesús Aquino Juan
+    </p>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Menú hamburguesa
+    const toggleBtn = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    toggleBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Carrusel simple
+    const carousel = document.querySelector('.carousel');
+    const slides = carousel.children;
+    let index = 0;
+
+    function showSlide(i) {
+      index = (i + slides.length) % slides.length;
+      carousel.style.transform = `translateX(-${index * 100}%)`;
+    }
+
+    document.getElementById('next').addEventListener('click', () => showSlide(index + 1));
+    document.getElementById('prev').addEventListener('click', () => showSlide(index - 1));
+
+    // Cambio automático de slide
+    setInterval(() => showSlide(index + 1), 5000);
+
+    
+  </script>
+</body>
+</html>
